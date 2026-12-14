@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>StreamX — Official Release Countdown</title>
+  <title>Siviu — Official Release Countdown</title>
   <style>
     * {
       box-sizing: border-box;
@@ -149,19 +149,18 @@
       font-size: 0.85rem;
       color: #524a66;
     }
-    #xtext {
-        color: #E60099;
+
+    #accent-letter {
+      color: #E60099;
     }
-    
   </style>
 </head>
 <body>
 
   <div class="logo">
     <span class="logo-icon"></span>
-    <span>STREAM<span id="xtext">X</span></span>
+    <span>SIVI<span id="accent-letter">U</span></span>
   </div>
-
 
   <div class="badge" id="status-badge">● RELEASE COUNTDOWN</div>
   <h1 id="main-title">Stream whenever you want.</h1>
@@ -197,15 +196,15 @@
   </div>
 
   <footer>
-    &copy; Streamx 2026 release
+    &copy; Siviu 2026 release
   </footer>
 
   <script>
     // Release date: Wednesday, December 16, 2026 at 14:00:00 (CET +01:00)
     const releaseDate = new Date("2026-12-16T14:00:00+01:00").getTime();
 
-    // Replace "#" with your StreamX link ("https://github.io") 5 minutes before launch
-    const streamxLink = "#";
+    // 👇 VERVANG "#" HIERONDER DOOR DE ECHTE LINK VAN JE SITE (bijv. "https://github.io") 👇
+    const siviuLink = "#";
 
     const timer = setInterval(function () {
       const now = new Date().getTime();
@@ -215,12 +214,12 @@
         clearInterval(timer);
 
         document.getElementById("status-badge").innerText = "● LIVE NOW";
-        document.getElementById("main-title").innerText = "StreamX is officially released!";
+        document.getElementById("main-title").innerText = "Siviu is officially released!";
         document.getElementById("sub-text").innerText = "The wait is over. Click the button below to start watching movies and series right away.";
         document.getElementById("countdown-boxes").style.display = "none";
 
         document.getElementById("action-area").innerHTML = `
-          <a href="${streamxLink}" class="release-btn">▶ Launch StreamX</a>
+          <a href="${siviuLink}" class="release-btn">▶ Launch Siviu</a>
         `;
         return;
       }
@@ -236,7 +235,6 @@
       document.getElementById("seconds").innerText = String(seconds).padStart(2, "0");
     }, 1000);
   </script>
-
 
 </body>
 </html>
